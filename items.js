@@ -1,0 +1,5 @@
+// 상품 목록. 한 줄에 하나: 번호, 상품 이름, 나온 영상 제목, 제휴 링크(쿠팡 https://link.coupang.com/ 또는 네이버 https://naver.me/ 로 시작)
+// 한 번 쓴 번호는 다른 상품에 다시 쓰지 않는다. 판매가 끝난 상품은 url 을 '' 로 비운다.
+window.ITEMS = [
+ {"no": 1, "name": "해파리 무드등", "video": "해파리 떼 속에서 헤엄쳐도 괜찮은 호수", "url": "https://naver.me/GprEmamh"},
+];
