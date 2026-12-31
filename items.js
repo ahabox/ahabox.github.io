@@ -2,6 +2,7 @@
 // 상품 목록. 한 줄에 하나: 번호, 상품 이름, 나온 영상 제목, 제휴 링크(쿠팡 https://link.coupang.com/ 또는 네이버 https://naver.me/ 로 시작)
 // 한 번 쓴 번호는 다른 상품에 다시 쓰지 않는다. 판매가 끝난 상품은 url 을 '' 로 비운다.
 window.ITEMS = [
+ {"no": 15, "name": "전기히터", "video": "냉장고를 연구하다 물총을 발명한 나사 기술자", "url": "https://naver.me/G5kiiOH4"},
  {"no": 14, "name": "두유제조기", "video": "물감 한 방울 없이 논에 거대한 그림을 키우는 마을", "url": "https://naver.me/50BNN81W"},
  {"no": 13, "name": "음식물처리기", "video": "쓰레기차가 한 대도 없는 마을", "url": "https://naver.me/x9VyyjHS"},
  {"no": 12, "name": "삼성 갤럭시 버즈3 FE", "video": "37년 만에 돌아온 비행기의 진실", "url": "https://naver.me/xSBTxhKV"},
