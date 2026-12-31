@@ -8,7 +8,7 @@ window.ITEMS = [
  {"no": 8, "name": "로티홈시스 플랫폼 접이식 카트", "video": "비버 76마리를 낙하산으로 떨어뜨린 이유", "url": "https://naver.me/GsBrN7LZ"},
  {"no": 7, "name": "일리안 스텐 무선 미니 가습기", "video": "집이 안 보이는 마을의 정체", "url": "https://naver.me/IGs0XDes"},
  {"no": 6, "name": "바잇미 강아지 패딩 조끼", "video": "바다에서 14명을 구한 개들, 왜 개가 뛰어들까?", "url": "https://naver.me/FBMPWXxo"},
- {"no": 5, "name": "불스원 점프스타터", "video": "여러 영상에서 함께 소개", "url": "https://naver.me/GprESYp8"},
+ {"no": 5, "name": "불스원 점프스타터", "video": "주민 대부분이 한 건물에 사는 마을", "url": "https://naver.me/GprESYp8"},
  {"no": 4, "name": "레토 캣타워", "video": "고양이 8천 마리를 높은 곳에서 데려온 두 남자", "url": "https://naver.me/GowdRpJ4"},
  {"no": 3, "name": "다낭·바나힐·호이안 여행", "video": "거대한 돌손이 다리를 받친다? 진짜는 따로 있다", "url": "https://naver.me/Ge7uKlUb"},
  {"no": 2, "name": "밸롭 썬더R2 러닝화", "video": "61살 농부가 마라톤에서 우승한 방법", "url": "https://naver.me/GCJopLpM"},
