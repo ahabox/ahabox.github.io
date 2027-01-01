@@ -3,9 +3,9 @@
 // 한 번 쓴 번호는 다른 상품에 다시 쓰지 않는다. 판매가 끝난 상품은 url 을 '' 로 비운다.
 window.ITEMS = [
  {"no": 21, "name": "비토 여행용 캐리어", "video": "세상에서 제일 이상한 마을 5곳 (긴 영상)", "url": "https://naver.me/xllHUnwd"},
- {"no": 20, "name": "디베아 무선청소기", "video": "준비 중인 새 영상", "url": "https://naver.me/xCjT4LB5"},
- {"no": 19, "name": "삼성 갤럭시 워치8", "video": "준비 중인 새 영상", "url": "https://naver.me/Gi0qFLaN"},
- {"no": 18, "name": "삼성 갤럭시탭 S10 라이트", "video": "준비 중인 새 영상", "url": "https://naver.me/xbKVENuU"},
+ {"no": 20, "name": "디베아 무선청소기", "video": "조개껍데기 460만 개로 덮인 지하 동굴", "url": "https://naver.me/xCjT4LB5"},
+ {"no": 19, "name": "삼성 갤럭시 워치8", "video": "집 안으로 국경선이 지나가는 마을", "url": "https://naver.me/Gi0qFLaN"},
+ {"no": 18, "name": "삼성 갤럭시탭 S10 라이트", "video": "종이비행기 세계 기록", "url": "https://naver.me/xbKVENuU"},
  {"no": 17, "name": "닌텐도 스위치2", "video": "부러진 팔에 뿌리는 깁스를 만들려다 나온 파티 장난감", "url": "https://naver.me/GVVUUHoK"},
  {"no": 16, "name": "정관장 선물세트", "video": "벌옷을 입고 꿀을 나르는 당나귀", "url": "https://naver.me/G9UMMF5U"},
  {"no": 15, "name": "전기히터", "video": "냉장고를 연구하다 물총을 발명한 나사 기술자", "url": "https://naver.me/G5kiiOH4"},
