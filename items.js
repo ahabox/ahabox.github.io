@@ -2,11 +2,11 @@
 // 상품 목록. 한 줄에 하나: 번호, 상품 이름, 나온 영상 제목, 제휴 링크(쿠팡 https://link.coupang.com/ 또는 네이버 https://naver.me/ 로 시작)
 // 한 번 쓴 번호는 다른 상품에 다시 쓰지 않는다. 판매가 끝난 상품은 url 을 '' 로 비운다.
 window.ITEMS = [
- {"no": 29, "name": "플라이토 LED 벽시계", "video": "곧 올라올 시간 이야기", "url": "https://naver.me/FNtdNiYD"},
- {"no": 28, "name": "에르고 컴퓨터 의자", "video": "곧 올라올 물건 이야기", "url": "https://naver.me/FuNXZyrE"},
- {"no": 27, "name": "삿포로·홋카이도 온천 여행 4일", "video": "곧 올라올 눈 나라 이야기", "url": "https://naver.me/GVVcwsOz"},
- {"no": 26, "name": "내손에 대용량 핫팩 60개", "video": "곧 올라올 추운 곳 이야기", "url": "https://naver.me/5reNuOwG"},
- {"no": 25, "name": "카르닉 체인 아이젠 19P", "video": "곧 올라올 겨울 이야기", "url": "https://naver.me/xZKcskdd"},
+ {"no": 29, "name": "플라이토 LED 벽시계", "video": "사람보다 인형이 많은 마을", "url": "https://naver.me/FNtdNiYD"},
+ {"no": 28, "name": "에르고 컴퓨터 의자", "video": "농담으로 시작한 타자기 악단", "url": "https://naver.me/FuNXZyrE"},
+ {"no": 27, "name": "삿포로·홋카이도 온천 여행 4일", "video": "원숭이는 왜 온천에 들어갈까", "url": "https://naver.me/GVVcwsOz"},
+ {"no": 26, "name": "내손에 대용량 핫팩 60개", "video": "만약 당신이 반년 동안 해가 안 드는 마을에 산다면", "url": "https://naver.me/5reNuOwG"},
+ {"no": 25, "name": "카르닉 체인 아이젠 19P", "video": "얼음이 노래하는 호수", "url": "https://naver.me/xZKcskdd"},
  {"no": 24, "name": "하이콜릭 접이식 등산스틱 2개 세트", "video": "땅속에 숨은 장소들 (긴 영상)", "url": "https://naver.me/5LQINN0z"},
  {"no": 23, "name": "서바이벅스 자가발전 라디오", "video": "지도에서 지워졌던 토끼 섬", "url": "https://naver.me/5MvRdWW1"},
  {"no": 22, "name": "스플렌더 보드게임", "video": "점술가 아들이 만든 점치는 공", "url": "https://naver.me/5UVRQxDr"},
